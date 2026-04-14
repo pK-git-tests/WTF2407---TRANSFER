@@ -27,8 +27,6 @@ For regular invites, we have compiled a list of people, with priority given to t
 - The rest will have to risk free transfer immediately after the reset from Thursday to Friday, we expect the state to fill up really quickly, so you have to be as fast as possible.
 - In a moment I will send instructions on how to proceed as efficiently as possible with dismissing units and how to transfer, especially for those with open transfer, so that they are as fast as possible.
 
-<img width="670" height="1111" alt="image" src="https://github.com/user-attachments/assets/22e8b512-bdab-45ef-9781-eb961aa81fea" />
-
 ### Failed transfer and what to do
 - If the free transfer fails, we have 2 options:
   - Try to jump via free transfer to another state that will be with us in the next transfer window (any state 2439+) and jump after us after 1 month - we will try to specify the number of the state to go to, which looked promising and should be safe there.
@@ -41,13 +39,15 @@ For regular invites, we have compiled a list of people, with priority given to t
 - In the new state we will split into 2 groups for a while, the main group will be in the ICE alliance, which will probably be our new home and a few of us will go to the WHL alliance, because they shared their invites for our group.
 - This list is for now indicative and we will see properly when we get there and it will change a lot depending on how many people make it through free transfer.
 
+<img width="670" height="1111" alt="image" src="https://github.com/user-attachments/assets/22e8b512-bdab-45ef-9781-eb961aa81fea" />
+
 **WHL**
 - Bear trap: 1:15, 18:30, 15:00 UTC
 - Foundry and Canyon based on votes - usually 2, 14 and 19 UTC
 - Players for WHL: pK, Matt, RASH, OG Rawls
 
 
-**ICE - This should be our new home in a long term **
+**ICE - This should be our new home in a long term**
 - Bear trap: 18:00, 1:30 UTC
 - Foundry and Canyon: 19 and 2 UTC
 - List of players: everyone else from the list
